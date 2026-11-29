@@ -1,9 +1,3 @@
-import { Layout } from "~/components/layout/Layout"
-
 export default function Playground() {
-  return (
-    <Layout>
-      <p>playground</p>
-    </Layout>
-  )
+  return <p className="p-6">playground</p>
 }
