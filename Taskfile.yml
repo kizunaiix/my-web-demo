@@ -77,9 +77,3 @@ tasks:
         -e GIN_MODE=release \
         -p 9000:9000 \
         kizunaiix/my-web-demo:latest
-
-  # # 可选：清理 Docker 容器
-  # docker:clean:
-  #   desc: "Remove Docker container"
-  #   cmds:
-  #     - docker rm -f my-web-demo-backend || true
