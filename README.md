@@ -4,7 +4,7 @@
 
 my-project/
 │
-├── AGENTS.md
+├── AGENTS.md 
 ├── Taskfile.yml
 ├── docker-compose.yml
 │

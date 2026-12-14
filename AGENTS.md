@@ -2,14 +2,15 @@
 
 给在本仓库工作的编码 agent 的约定。与用户交流用中文，提交信息也用中文。
 
-## 当前进度
+## docs for AI
 
-这个项目已经存放了数月，很多代码都要废弃重做。当前在重写前端的部分，不关注`backend/`下的代码。
-
+- 所有的vibe coding相关文档存放在docs/
+- docs/tasks.md 存放当前的项目进度
+- docs/apec/ 存放项目的每一次功能要求变动
 
 ## 项目概览
 
-习惯养成/打卡应用，单仓前后端：
+TODO应用，单仓前后端：
 - `frontend/`：bun + React 19 + React Router 8（framework 模式，`ssr: false` 的 SPA，basename `/my-web-demo/`）+ Tailwind 4 + shadcn/ui。
 - `backend/`：Go 1.25 + Gin + zap + swaggo；GORM/PostgreSQL 仅有接口占位，当前使用内存 repository。
 - 部署：Gin 托管前端产物、nginx 反代，容器化/minikube 部分尚未验证。
